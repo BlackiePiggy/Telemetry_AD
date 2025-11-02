@@ -1,0 +1,19 @@
+{
+  "statistical_features": {
+    "mean": true,
+    "std": true,
+    "min": true,
+    "max": true,
+    "median": false,
+    "q25": false,
+    "q75": false,
+    "skewness": false,
+    "kurtosis": false,
+    "range": true,
+    "iqr": false
+  },
+  "windows": [30],
+  "include_derivatives": true,
+  "derivative_order": 1,
+  "include_cross_features": false
+}

@@ -1,0 +1,6 @@
+evaluations
+generated_data
+processed_data
+trained_models
+__pycache__/
+.idea
